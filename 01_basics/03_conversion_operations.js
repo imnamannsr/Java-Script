@@ -18,3 +18,24 @@ console.log(integerAge2) //NaN
 //boolean 0/1 (depends)
 //"" => false (in boolean)
 //"Naman" => true
+
+
+//------------Operations-----------
+let value = 3
+let negvalue = -value
+console.log(negvalue)
+
+// console.log(2+2)
+// console.log(2-2)
+// console.log(2*2)
+// console.log(2**3)
+// console.log(2/3) //prints 0.666666666666
+// console.log(2%3)
+
+let str1 = "Hello "
+let str2 = "Naman"
+
+console.log(str1+str2)
+
+console.log("1"+ 2 + 2) //prints 122
+console.log(1 + 2 + "2") //prints 32
