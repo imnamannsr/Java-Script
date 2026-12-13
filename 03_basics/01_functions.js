@@ -32,3 +32,13 @@ console.log(loginUserMessage("Naman"))
 console.log(loginUserMessage())
 
 //We can write username = "Default" in parameter of a function to set it's default value whenever there is no user input!
+const obj = {
+    username : "Naman Singh",
+    ID : 59
+}
+
+function handleObject(anyobj){
+    console.log(`Username is ${anyobj.username} with ID ${anyobj.ID}`)
+}
+
+handleObject(obj)
