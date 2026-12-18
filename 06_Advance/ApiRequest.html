@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: #ddd8d8;">
+    <h1>XMLHttpRequest object progresses through five readyState values (0–4), from creation to completion.</h1>  ⁠
+
+    <br>UNSENT (0) — Object created; open() not yet called.</br> ⁠
+    <br>(1) — open() called; headers can be set via setRequestHeader().</br>  ⁠
+    <br>HEADERS_RECEIVED (2) — send() called; response headers and status are available. ⁠</br>
+    <br>LOADING (3) — Response body is downloading; responseText holds partial data. ⁠</br>
+    <br>DONE (4) — Transfer complete or failed; full response is accessible.</br> ⁠
+</body>
+<script>
+    const requestUrl = 'https://api.github.com/users/mojombo'
+    const xhr = new XMLHttpRequest();
+    xhr.open('GET',requestUrl)
+    xhr.onreadystatechange = function(){
+        console.log(xhr.readyState)
+        if(xhr.readyState === 4){
+            const data = JSON .parse(this.responseText)
+            console.log(data)
+            console.log(data.name)
+        }
+    }
+    xhr.send()
+</script>
+</html>
